@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en" class="sweep" data-prod="1" data-fx="none" data-type-name="Bebas Neue">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Basis — Terminal</title>
+<meta name="description" content="The Basis terminal: every Hyperliquid perp, every Montra launch, spot and stock perps on one screen, with a $25,000 demo account to trade them on.">
+<link rel="canonical" href="https://app.tradeonbasis.com/">
+<meta name="theme-color" content="#050505">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Basis">
+<meta property="og:url" content="https://app.tradeonbasis.com/">
+<meta property="og:title" content="Basis — Terminal">
+<meta property="og:description" content="The Basis terminal: every Hyperliquid perp, every Montra launch, spot and stock perps on one screen, with a $25,000 demo account to trade them on.">
+<meta property="og:image" content="https://tradeonbasis.com/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Basis — Terminal">
+<meta name="twitter:description" content="The Basis terminal: every Hyperliquid perp, every Montra launch, spot and stock perps on one screen, with a $25,000 demo account to trade them on.">
+<meta name="twitter:image" content="https://tradeonbasis.com/assets/og.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/base.css?v=24">
+<link rel="stylesheet" href="/css/sweep.css?v=25">
+<link rel="stylesheet" href="/css/type-fx.css?v=1">
+<link rel="stylesheet" href="/css/pages.css?v=3">
+<link rel="stylesheet" href="/css/terminal.css?v=5">
+<link rel="icon" href="/assets/basis-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/assets/basis-mark.svg">
+<script>try{if(sessionStorage.getItem('basis-splash'))document.documentElement.classList.add('nosplash')}catch(e){}</script>
+</head>
+<body>
+<div class="splash" id="splash" aria-hidden="true"><div class="mark"><span class="gl"><svg class="hlogo" viewBox="0 -0.8 33.05 7.8" height="16" fill="currentColor" role="img" aria-label="Basis"><rect x="0.62" y="0.2" width="0.45" height="4.2" fill="var(--down, #ff5a5a)"/><rect x="0" y="1.0" width="1.7" height="2.4" fill="var(--down, #ff5a5a)"/><rect x="3.12" y="1.2" width="0.45" height="5.8" fill="var(--up, #37d67a)"/><rect x="2.5" y="2.4" width="1.7" height="4.0" fill="var(--up, #37d67a)"/><rect x="6.15" y="0" width="1.7" height="7"/><rect x="6.15" y="0" width="4" height="1.7"/><rect x="6.15" y="2.65" width="4" height="1.7"/><rect x="6.15" y="5.3" width="4" height="1.7"/><rect x="9.45" y="1.7" width="1.7" height="0.95"/><rect x="9.45" y="4.35" width="1.7" height="0.95"/><rect x="12.45" y="0" width="1.7" height="7"/><rect x="15.75" y="0" width="1.7" height="7"/><rect x="12.45" y="0" width="5" height="1.7"/><rect x="12.45" y="2.65" width="5" height="1.7"/><rect x="18.75" y="0" width="5" height="1.7"/><rect x="18.75" y="0" width="1.7" height="4.35"/><rect x="18.75" y="2.65" width="5" height="1.7"/><rect x="22.05" y="2.65" width="1.7" height="4.35"/><rect x="18.75" y="5.3" width="5" height="1.7"/><rect x="25.05" y="0.9" width="1.7" height="6.1"/><rect x="25.68" y="-0.7" width="0.45" height="1.6"/><rect x="28.05" y="0" width="5" height="1.7"/><rect x="28.05" y="0" width="1.7" height="4.35"/><rect x="28.05" y="2.65" width="5" height="1.7"/><rect x="31.35" y="2.65" width="1.7" height="4.35"/><rect x="28.05" y="5.3" width="5" height="1.7"/></svg><svg class="hlogo ghost g1" viewBox="0 -0.8 33.05 7.8" height="16" fill="currentColor" aria-hidden="true"><rect x="0.62" y="0.2" width="0.45" height="4.2" fill="var(--down, #ff5a5a)"/><rect x="0" y="1.0" width="1.7" height="2.4" fill="var(--down, #ff5a5a)"/><rect x="3.12" y="1.2" width="0.45" height="5.8" fill="var(--up, #37d67a)"/><rect x="2.5" y="2.4" width="1.7" height="4.0" fill="var(--up, #37d67a)"/><rect x="6.15" y="0" width="1.7" height="7"/><rect x="6.15" y="0" width="4" height="1.7"/><rect x="6.15" y="2.65" width="4" height="1.7"/><rect x="6.15" y="5.3" width="4" height="1.7"/><rect x="9.45" y="1.7" width="1.7" height="0.95"/><rect x="9.45" y="4.35" width="1.7" height="0.95"/><rect x="12.45" y="0" width="1.7" height="7"/><rect x="15.75" y="0" width="1.7" height="7"/><rect x="12.45" y="0" width="5" height="1.7"/><rect x="12.45" y="2.65" width="5" height="1.7"/><rect x="18.75" y="0" width="5" height="1.7"/><rect x="18.75" y="0" width="1.7" height="4.35"/><rect x="18.75" y="2.65" width="5" height="1.7"/><rect x="22.05" y="2.65" width="1.7" height="4.35"/><rect x="18.75" y="5.3" width="5" height="1.7"/><rect x="25.05" y="0.9" width="1.7" height="6.1"/><rect x="25.68" y="-0.7" width="0.45" height="1.6"/><rect x="28.05" y="0" width="5" height="1.7"/><rect x="28.05" y="0" width="1.7" height="4.35"/><rect x="28.05" y="2.65" width="5" height="1.7"/><rect x="31.35" y="2.65" width="1.7" height="4.35"/><rect x="28.05" y="5.3" width="5" height="1.7"/></svg><svg class="hlogo ghost g2" viewBox="0 -0.8 33.05 7.8" height="16" fill="currentColor" aria-hidden="true"><rect x="0.62" y="0.2" width="0.45" height="4.2" fill="var(--down, #ff5a5a)"/><rect x="0" y="1.0" width="1.7" height="2.4" fill="var(--down, #ff5a5a)"/><rect x="3.12" y="1.2" width="0.45" height="5.8" fill="var(--up, #37d67a)"/><rect x="2.5" y="2.4" width="1.7" height="4.0" fill="var(--up, #37d67a)"/><rect x="6.15" y="0" width="1.7" height="7"/><rect x="6.15" y="0" width="4" height="1.7"/><rect x="6.15" y="2.65" width="4" height="1.7"/><rect x="6.15" y="5.3" width="4" height="1.7"/><rect x="9.45" y="1.7" width="1.7" height="0.95"/><rect x="9.45" y="4.35" width="1.7" height="0.95"/><rect x="12.45" y="0" width="1.7" height="7"/><rect x="15.75" y="0" width="1.7" height="7"/><rect x="12.45" y="0" width="5" height="1.7"/><rect x="12.45" y="2.65" width="5" height="1.7"/><rect x="18.75" y="0" width="5" height="1.7"/><rect x="18.75" y="0" width="1.7" height="4.35"/><rect x="18.75" y="2.65" width="5" height="1.7"/><rect x="22.05" y="2.65" width="1.7" height="4.35"/><rect x="18.75" y="5.3" width="5" height="1.7"/><rect x="25.05" y="0.9" width="1.7" height="6.1"/><rect x="25.68" y="-0.7" width="0.45" height="1.6"/><rect x="28.05" y="0" width="5" height="1.7"/><rect x="28.05" y="0" width="1.7" height="4.35"/><rect x="28.05" y="2.65" width="5" height="1.7"/><rect x="31.35" y="2.65" width="1.7" height="4.35"/><rect x="28.05" y="5.3" width="5" height="1.7"/></svg></span><div class="cmd"></div></div><div class="bar"><i></i></div></div>
+<header class="site-header" id="header">
+  <div class="bar">
+    <a class="brand" href="https://tradeonbasis.com/" aria-label="Basis home"><svg class="logo" viewBox="0 -0.8 33.05 7.8" height="16" fill="currentColor" role="img" aria-label="Basis"><rect x="0.62" y="0.2" width="0.45" height="4.2" fill="var(--down, #ff5a5a)"/><rect x="0" y="1.0" width="1.7" height="2.4" fill="var(--down, #ff5a5a)"/><rect x="3.12" y="1.2" width="0.45" height="5.8" fill="var(--up, #37d67a)"/><rect x="2.5" y="2.4" width="1.7" height="4.0" fill="var(--up, #37d67a)"/><rect x="6.15" y="0" width="1.7" height="7"/><rect x="6.15" y="0" width="4" height="1.7"/><rect x="6.15" y="2.65" width="4" height="1.7"/><rect x="6.15" y="5.3" width="4" height="1.7"/><rect x="9.45" y="1.7" width="1.7" height="0.95"/><rect x="9.45" y="4.35" width="1.7" height="0.95"/><rect x="12.45" y="0" width="1.7" height="7"/><rect x="15.75" y="0" width="1.7" height="7"/><rect x="12.45" y="0" width="5" height="1.7"/><rect x="12.45" y="2.65" width="5" height="1.7"/><rect x="18.75" y="0" width="5" height="1.7"/><rect x="18.75" y="0" width="1.7" height="4.35"/><rect x="18.75" y="2.65" width="5" height="1.7"/><rect x="22.05" y="2.65" width="1.7" height="4.35"/><rect x="18.75" y="5.3" width="5" height="1.7"/><rect x="25.05" y="0.9" width="1.7" height="6.1"/><rect x="25.68" y="-0.7" width="0.45" height="1.6"/><rect x="28.05" y="0" width="5" height="1.7"/><rect x="28.05" y="0" width="1.7" height="4.35"/><rect x="28.05" y="2.65" width="5" height="1.7"/><rect x="31.35" y="2.65" width="1.7" height="4.35"/><rect x="28.05" y="5.3" width="5" height="1.7"/></svg></a>
+    <nav aria-label="Sections"><a href="https://tradeonbasis.com/#terminal">Markets</a><a href="https://tradeonbasis.com/#try">Try a trade</a><a href="https://tradeonbasis.com/#how-it-works">How it works</a><a href="https://tradeonbasis.com/#pricing">Pricing</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/#faq">FAQ</a></nav>
+    <div class="right"><a class="btn small ghost" href="https://tradeonbasis.com/pool/">Pool</a><a class="btn small primary" href="/">Open the terminal</a><button class="btn menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
+  </div>
+</header>
+<main id="top">
+  
+  
+  <div class="term" id="term">
+    <div class="acct panel" id="acct">
+      <div class="ac jump"><span class="k">Ticker</span><div class="jumpbox"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="tmJump" placeholder="Jump to market" autocomplete="off" spellcheck="false" aria-label="Jump to market"><kbd>&#8629;</kbd><div class="sugg" id="tmJumpList" role="listbox"></div></div></div>
+      <div class="ac"><span class="k">Account</span><div class="seg" id="acctPick"><button aria-pressed="true">$25K · 1-Step Open</button><button disabled title="Connect a wallet to open accounts">+ New</button></div></div>
+      <div class="ac"><span class="k">Equity</span><b class="v num" id="acEq">$25,000.00</b></div>
+      <div class="ac"><span class="k">Open P&amp;L</span><b class="v num" id="acPnl">$0.00</b></div>
+      <div class="ac"><span class="k">Daily floor</span><b class="v num" id="acDaily">$24,250</b></div>
+      <div class="ac"><span class="k">Total floor</span><b class="v num" id="acTotal">$23,500</b></div>
+      <div class="ac"><span class="k">Target</span><b class="v num" id="acTarget">$27,500</b></div>
+      <div class="ac prog"><span class="k">To target</span><div class="floor"><div class="track"><div class="zone"></div><div class="mark" style="left:37.5%" title="Daily floor"></div><div class="pin" id="simPin" style="left:37.5%"></div></div></div><b class="v num" id="acPct">0.0%</b></div>
+      <div class="ac right"><span class="k"><i class="live"></i>Demo</span><span class="v small">Simulated · fills off the Hyperliquid book</span></div>
+    </div>
+
+    <aside class="mkts panel" id="mkts">
+      <div class="head"><h3>Markets</h3><span class="eyebrow"><span class="live">Live</span></span></div>
+      <label class="search"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="tmSearch" type="search" placeholder="Search markets" autocomplete="off" spellcheck="false"><kbd>/</kbd></label>
+      <div class="tabs" id="tmTabs"><button aria-pressed="true" data-group="perps">Perps</button><button data-group="launches">Launches</button><button data-group="spot">Spot</button><button data-group="stocks">Stocks</button></div>
+      <div class="mhead"><span>Market</span><span>Price</span><span>24h</span></div>
+      <div class="mlist" id="tmRows"></div>
+      <div class="foot"><span id="tmCount">— markets</span><span>up to 20x</span></div>
+    </aside>
+
+    <div class="tmain">
+      <div class="panel chart" id="sim" data-win="app.tradeonbasis.com · 1-step open · $25,000">
+        <div class="ticker">
+          <div class="name"><span class="av" id="tmAv"><img src="https://app.hyperliquid.xyz/coins/HYPE.svg" alt="" onerror="this.remove()" onload="this.parentNode.classList.add('ok')">HY</span><span id="tmSym">HYPE</span> <small id="tmKind">PERP · Hyperliquid · <i class="live">live</i></small></div>
+          <div class="price num"><span id="simPx">62.70</span><span id="simChg" class="up">+0.0%</span></div>
+          <div class="seg tf" id="tmTf"><button data-tf="1m" aria-pressed="true">1m</button><button data-tf="5m">5m</button><button data-tf="15m">15m</button><button data-tf="1h">1h</button></div>
+        </div>
+        <div class="chartbox" id="simBox"><canvas id="simChart"></canvas></div>
+        <div class="tstats"><span>MARK <b id="tmMark">—</b></span><span>24H VOL <b id="tmVol">—</b></span><span>OI <b id="tmOi">—</b></span><span class="fund">FUNDING <b id="tmFund">—</b><em id="tmFundIn" title="Next funding">—</em></span><span>MAX LEV <b id="tmLev">—</b></span></div>
+      </div>
+      <div class="panel ledger" id="tlog">
+        <div class="head"><h3>Activity</h3><div class="tabs" id="tlTabs"><button aria-pressed="true" data-k="pos">Position</button><button data-k="hist">History</button><button data-k="rules">Rules</button></div></div>
+        <div class="tl" data-k="pos">
+          <div class="kv wide">
+            <div><div class="k">Position</div><div class="v" id="simPos">Flat</div></div>
+            <div><div class="k">Entry</div><div class="v" id="tmEntry">—</div></div>
+            <div><div class="k">Take profit</div><div class="v up" id="tmTp">—</div></div>
+            <div><div class="k">Stop loss</div><div class="v down" id="tmSl">—</div></div>
+            <div><div class="k">Liquidation</div><div class="v" id="tmLiq">—</div></div>
+            <div><div class="k">Fees paid</div><div class="v" id="simFees">$0</div></div>
+          </div>
+        </div>
+        <div class="tl hidden" data-k="hist"><div class="log" id="simLog"></div></div>
+        <div class="tl hidden" data-k="rules"><div class="rules"><div><b>Daily floor</b> 97% of the 00:00 UTC balance. <span id="simRoom">room: $1,500 down · $2,500 up</span></div><div><b>Total floor</b> 94% of initial size. Static, never trails.</div><div><b>Target</b> 10% above initial size. Hit it with positions open and you are funded on the spot.</div><div><b>Margin</b> 25% of balance per position. Liquidation at 90% of margin lost.</div><div><b>Fees</b> 0.035% taker plus 0.02% slippage, same as the funded terminal.</div></div></div>
+      </div>
+    </div>
+
+    <aside class="book panel" id="book">
+      <div class="head"><div class="tabs" id="bkTabs"><button aria-pressed="true" data-k="book">Book</button><button data-k="trades">Trades</button></div><span class="eyebrow bksym"><span id="bkSym">HYPE</span><span class="live">L2</span></span></div>
+      <div class="bkbody">
+        <section class="bk" data-k="book">
+          <div class="bkhead"><span>Price</span><span>Size</span><span>Total</span></div>
+          <div class="side asks" id="bkAsks"></div>
+          <div class="spread" id="bkSpread"><b id="bkMid">—</b><span><i>Spread</i> <em id="bkSpr">—</em></span></div>
+          <div class="side bids" id="bkBids"></div>
+          <div class="imb" id="bkImb"><div class="bar"><i id="bkImbBar" style="width:50%"></i></div><div class="lbl"><span class="up" id="bkBidPct">50%</span><span>Bids · Asks</span><span class="down" id="bkAskPct">50%</span></div></div>
+        </section>
+        <section class="tape hidden" data-k="trades">
+          <div class="bkhead"><span>Price</span><span>Size</span><span>Time</span></div>
+          <div class="trows" id="bkTrades"><div class="empty">Waiting for prints…</div></div>
+        </section>
+      </div>
+    </aside>
+
+    <aside class="order panel side" id="order">
+      <div class="head"><h3>Order</h3><span class="eyebrow" id="tmOrderSym">HYPE · PERP</span></div>
+      <div class="kv">
+        <div><div class="k">Equity</div><div class="v" id="simEq">$25,000</div></div>
+        <div><div class="k">Open P&amp;L</div><div class="v" id="simPnl">$0</div></div>
+      </div>
+      <div class="lvrow"><span class="k">Size</span><b class="v num" id="tmSize">$6,250 margin · $62,500 notional</b></div>
+      <div class="seg" id="simSize"><button data-size="5">5x</button><button data-size="10" aria-pressed="true">10x</button><button data-size="20">20x</button></div>
+      <div class="lv" id="simLv">
+        <div class="lvrow"><span class="k">Take profit</span><div class="chips" data-k="tp"><button data-pct="0">Off</button><button data-pct="0.5">+0.5%</button><button data-pct="1" aria-pressed="true">+1%</button><button data-pct="2">+2%</button><button data-pct="5">+5%</button></div></div>
+        <div class="lvrow"><span class="k">Stop loss</span><div class="chips" data-k="sl"><button data-pct="0">Off</button><button data-pct="0.25">-0.25%</button><button data-pct="0.5" aria-pressed="true">-0.5%</button><button data-pct="1">-1%</button><button data-pct="2">-2%</button></div></div>
+        <div class="lvrow"><span class="k">Liquidation</span><b class="v" id="simLiq">-9.0% from entry at 10x</b></div>
+      </div>
+      <div class="actions">
+        <button class="btn buy" id="simLong">Long</button>
+        <button class="btn sell" id="simShort">Short</button>
+        <button class="btn flat" id="simClose" disabled>Close</button>
+      </div>
+      <div class="status" id="simStatus">Flat. 25% of balance goes in as margin. Long or short when you like the look of it, then drag your TP and SL on the chart.</div>
+      <div class="keys" id="tmKeys"><span><kbd>L</kbd> long</span><span><kbd>S</kbd> short</span><span><kbd>C</kbd> close</span><span><kbd>1</kbd><kbd>2</kbd><kbd>3</kbd> leverage</span><span><kbd>/</kbd> search</span></div>
+      <div class="orow"><button class="btn small ghost" id="simReset">Reset account</button><a class="btn small" href="https://tradeonbasis.com/#pricing">Open a real account →</a></div>
+    </aside>
+  </div>
+</main>
+<footer class="site-footer slim" id="footer">
+  <div class="wrap inner">
+    <div class="fbottom">
+      <span>© 2026 Basis · Accounts are simulated; no order is sent to any exchange. Prices from Hyperliquid and Montra, live.</span>
+      <div class="switch"><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="https://tradeonbasis.com/">Home</a></div>
+    </div>
+  </div>
+</footer>
+<script src="/js/hl.js?v=10"></script>
+<script src="/js/montra.js?v=2"></script>
+<script src="/js/core.js?v=13"></script>
+<script src="/js/sim.js?v=5"></script>
+<script src="/js/type.js?v=4"></script>
+<script src="/js/fx.js?v=15"></script>
+<script src="/js/terminal.js?v=5"></script>
+</body>
+</html>
