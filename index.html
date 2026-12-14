@@ -1,6 +1,7 @@
 <!DOCTYPE html>
-<html lang="en" class="sweep" data-prod="1" data-fx="none" data-type-name="Bebas Neue">
+<html lang="en" data-gate="6094ee2f8cb41be593dca994d485c0b83fa49b8655ddea7aa4a91b2e2ed8d7cf" class="sweep" data-prod="1" data-fx="none" data-type-name="Bebas Neue">
 <head>
+<meta name="robots" content="noindex"><style>html.gated body>:not(.gate){visibility:hidden}</style><script>try{if(localStorage.getItem("basis-beta")===null)document.documentElement.classList.add("gated")}catch(e){document.documentElement.classList.add("gated")}</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Basis — Terminal</title>
@@ -25,8 +26,9 @@
 <link rel="stylesheet" href="/css/base.css?v=24">
 <link rel="stylesheet" href="/css/sweep.css?v=25">
 <link rel="stylesheet" href="/css/type-fx.css?v=1">
-<link rel="stylesheet" href="/css/pages.css?v=3">
-<link rel="stylesheet" href="/css/terminal.css?v=5">
+<link rel="stylesheet" href="/css/pages.css?v=4">
+<link rel="stylesheet" href="/css/terminal.css?v=10">
+<link rel="stylesheet" href="/css/help.css?v=1">
 <link rel="icon" href="/assets/basis-mark.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="/assets/basis-mark.svg">
 <script>try{if(sessionStorage.getItem('basis-splash'))document.documentElement.classList.add('nosplash')}catch(e){}</script>
@@ -36,7 +38,7 @@
 <header class="site-header" id="header">
   <div class="bar">
     <a class="brand" href="https://tradeonbasis.com/" aria-label="Basis home"><svg class="logo" viewBox="0 -0.8 33.05 7.8" height="16" fill="currentColor" role="img" aria-label="Basis"><rect x="0.62" y="0.2" width="0.45" height="4.2" fill="var(--down, #ff5a5a)"/><rect x="0" y="1.0" width="1.7" height="2.4" fill="var(--down, #ff5a5a)"/><rect x="3.12" y="1.2" width="0.45" height="5.8" fill="var(--up, #37d67a)"/><rect x="2.5" y="2.4" width="1.7" height="4.0" fill="var(--up, #37d67a)"/><rect x="6.15" y="0" width="1.7" height="7"/><rect x="6.15" y="0" width="4" height="1.7"/><rect x="6.15" y="2.65" width="4" height="1.7"/><rect x="6.15" y="5.3" width="4" height="1.7"/><rect x="9.45" y="1.7" width="1.7" height="0.95"/><rect x="9.45" y="4.35" width="1.7" height="0.95"/><rect x="12.45" y="0" width="1.7" height="7"/><rect x="15.75" y="0" width="1.7" height="7"/><rect x="12.45" y="0" width="5" height="1.7"/><rect x="12.45" y="2.65" width="5" height="1.7"/><rect x="18.75" y="0" width="5" height="1.7"/><rect x="18.75" y="0" width="1.7" height="4.35"/><rect x="18.75" y="2.65" width="5" height="1.7"/><rect x="22.05" y="2.65" width="1.7" height="4.35"/><rect x="18.75" y="5.3" width="5" height="1.7"/><rect x="25.05" y="0.9" width="1.7" height="6.1"/><rect x="25.68" y="-0.7" width="0.45" height="1.6"/><rect x="28.05" y="0" width="5" height="1.7"/><rect x="28.05" y="0" width="1.7" height="4.35"/><rect x="28.05" y="2.65" width="5" height="1.7"/><rect x="31.35" y="2.65" width="1.7" height="4.35"/><rect x="28.05" y="5.3" width="5" height="1.7"/></svg></a>
-    <nav aria-label="Sections"><a href="https://tradeonbasis.com/#terminal">Markets</a><a href="https://tradeonbasis.com/#try">Try a trade</a><a href="https://tradeonbasis.com/#how-it-works">How it works</a><a href="https://tradeonbasis.com/#pricing">Pricing</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/#faq">FAQ</a></nav>
+    <nav aria-label="Sections"><a href="https://tradeonbasis.com/#terminal">Markets</a><a href="https://tradeonbasis.com/#try">Try a trade</a><a href="https://tradeonbasis.com/#how-it-works">How it works</a><a href="https://tradeonbasis.com/#pricing">Pricing</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/rules/">Rules</a><a href="https://tradeonbasis.com/#faq">FAQ</a></nav>
     <div class="right"><a class="btn small ghost" href="https://tradeonbasis.com/pool/">Pool</a><a class="btn small primary" href="/">Open the terminal</a><button class="btn menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button></div>
   </div>
 </header>
@@ -46,14 +48,15 @@
   <div class="term" id="term">
     <div class="acct panel" id="acct">
       <div class="ac jump"><span class="k">Ticker</span><div class="jumpbox"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><input id="tmJump" placeholder="Jump to market" autocomplete="off" spellcheck="false" aria-label="Jump to market"><kbd>&#8629;</kbd><div class="sugg" id="tmJumpList" role="listbox"></div></div></div>
-      <div class="ac"><span class="k">Account</span><div class="seg" id="acctPick"><button aria-pressed="true">$25K · 1-Step Open</button><button disabled title="Connect a wallet to open accounts">+ New</button></div></div>
+      <div class="ac"><span class="k">Account</span><div class="seg" id="acctPick"><button aria-pressed="true" data-acct="demo">Demo $25K</button><button id="acNew" disabled title="Connect a wallet to open accounts">+ New</button></div></div>
       <div class="ac"><span class="k">Equity</span><b class="v num" id="acEq">$25,000.00</b></div>
       <div class="ac"><span class="k">Open P&amp;L</span><b class="v num" id="acPnl">$0.00</b></div>
       <div class="ac"><span class="k">Daily floor</span><b class="v num" id="acDaily">$24,250</b></div>
       <div class="ac"><span class="k">Total floor</span><b class="v num" id="acTotal">$23,500</b></div>
       <div class="ac"><span class="k">Target</span><b class="v num" id="acTarget">$27,500</b></div>
       <div class="ac prog"><span class="k">To target</span><div class="floor"><div class="track"><div class="zone"></div><div class="mark" style="left:37.5%" title="Daily floor"></div><div class="pin" id="simPin" style="left:37.5%"></div></div></div><b class="v num" id="acPct">0.0%</b></div>
-      <div class="ac right"><span class="k"><i class="live"></i>Demo</span><span class="v small">Simulated · fills off the Hyperliquid book</span></div>
+      <div class="ac wallet"><span class="k">Wallet<em class="twchip" id="twChip" hidden>test wallet</em></span><div class="seg"><button id="acPayout" class="payout" hidden>Payout</button><button id="acConnect" title="Connect a wallet">Connect</button></div></div>
+      <div class="ac right"><span class="k" id="acMode"><i class="live"></i>Demo</span><span class="v small" id="acModeSub">Simulated · fills off the Hyperliquid book</span></div>
     </div>
 
     <aside class="mkts panel" id="mkts">
@@ -86,6 +89,7 @@
             <div><div class="k">Liquidation</div><div class="v" id="tmLiq">—</div></div>
             <div><div class="k">Fees paid</div><div class="v" id="simFees">$0</div></div>
           </div>
+          <div class="apos" id="apPositions" hidden></div>
         </div>
         <div class="tl hidden" data-k="hist"><div class="log" id="simLog"></div></div>
         <div class="tl hidden" data-k="rules"><div class="rules"><div><b>Daily floor</b> 97% of the 00:00 UTC balance. <span id="simRoom">room: $1,500 down · $2,500 up</span></div><div><b>Total floor</b> 94% of initial size. Static, never trails.</div><div><b>Target</b> 10% above initial size. Hit it with positions open and you are funded on the spot.</div><div><b>Margin</b> 25% of balance per position. Liquidation at 90% of margin lost.</div><div><b>Fees</b> 0.035% taker plus 0.02% slippage, same as the funded terminal.</div></div></div>
@@ -132,21 +136,58 @@
       <div class="orow"><button class="btn small ghost" id="simReset">Reset account</button><a class="btn small" href="https://tradeonbasis.com/#pricing">Open a real account →</a></div>
     </aside>
   </div>
+  <!-- engine sheets (js/app.js): buy an account onchain, request a payout -->
+  <div class="sheet" id="buySheet" hidden>
+    <div class="sheetbox panel" role="dialog" aria-modal="true" aria-label="New account">
+      <div class="head"><h3>New account</h3><span class="eyebrow"><span class="live">USDC · onchain</span></span><button class="xbtn" id="buyClose" aria-label="Close">&#215;</button></div>
+      <div class="sheetbody">
+        <div class="k">Plan × size · fee in USDC</div>
+        <div class="pgrid" id="buyGrid"><div class="gh"><span></span></div></div>
+        <div class="gcap" id="buyCap"></div>
+        <div class="terms" id="buyTerms">—</div>
+        <label class="field"><span class="k">Referral code</span><input id="buyCode" placeholder="optional" autocomplete="off" spellcheck="false" maxlength="32"></label>
+        <div class="hint" id="buyHint"></div>
+        <div class="total"><span class="k">Total</span><b class="v num" id="buyTotal">—</b></div>
+        <div class="payway" id="buyWay" hidden><button data-way="usdc" aria-pressed="true">Pay in USDC</button><button data-way="credit">Pay with credit</button></div>
+        <div class="steps" id="buySteps"><span data-s="approve">1 · approve</span><span data-s="buy">2 · buy</span><span data-s="index">3 · indexer</span></div>
+        <div class="status" id="buyStatus">Loading plans…</div>
+        <div class="srow"><button class="btn primary" id="buyGo" disabled>Approve USDC</button><button class="btn ghost" id="buyCancel">Cancel</button></div>
+      </div>
+    </div>
+  </div>
+  <div class="sheet" id="paySheet" hidden>
+    <div class="sheetbox panel" role="dialog" aria-modal="true" aria-label="Payout">
+      <div class="head"><h3>Payout</h3><span class="eyebrow" id="payAcct">—</span><button class="xbtn" id="payClose" aria-label="Close">&#215;</button></div>
+      <div class="sheetbody">
+        <div class="kv"><div><div class="k">Gross</div><div class="v" id="payGross">—</div></div><div><div class="k">You receive · 80%</div><div class="v up" id="payNet">—</div></div><div><div class="k">Challenge window</div><div class="v" id="payWindow">—</div></div><div><div class="k">Stage</div><div class="v" id="payStage">—</div></div><div><div class="k">Pays to</div><div class="v" id="payWhere">—</div></div><div><div class="k">Queue</div><div class="v" id="payQueue">not queued</div></div></div>
+        <div class="payway" id="payTo"><button data-to="wallet" aria-pressed="true">USDC to my wallet</button><button data-to="credit">Account credit</button></div>
+        <div class="steps" id="paySteps"><span data-s="Requested">Requested</span><span data-s="Verified">Verified</span><span data-s="Paid">Paid</span></div>
+        <div class="status" id="payStatus"></div>
+        <div class="srow"><button class="btn primary" id="payGo">Request payout</button><button class="btn ghost" id="payCancel" hidden>Cancel request</button><button class="btn ghost" id="payDone">Close</button></div>
+      </div>
+    </div>
+  </div>
 </main>
 <footer class="site-footer slim" id="footer">
   <div class="wrap inner">
     <div class="fbottom">
       <span>© 2026 Basis · Accounts are simulated; no order is sent to any exchange. Prices from Hyperliquid and Montra, live.</span>
-      <div class="switch"><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="https://tradeonbasis.com/">Home</a></div>
+      <div class="switch"><a href="https://tradeonbasis.com/docs/">Docs</a><a href="https://tradeonbasis.com/rules/">Rules</a><a href="https://tradeonbasis.com/pool/">Pool</a><a href="#help">Help</a><a href="https://tradeonbasis.com/terms/">Terms</a><a href="https://tradeonbasis.com/privacy/">Privacy</a><a href="https://tradeonbasis.com/">Home</a></div>
     </div>
   </div>
 </footer>
 <script src="/js/hl.js?v=10"></script>
 <script src="/js/montra.js?v=2"></script>
 <script src="/js/core.js?v=13"></script>
-<script src="/js/sim.js?v=5"></script>
+<script src="/js/sim.js?v=7"></script>
 <script src="/js/type.js?v=4"></script>
 <script src="/js/fx.js?v=15"></script>
-<script src="/js/terminal.js?v=5"></script>
+<script>window.BASIS_API='https://api.tradeonbasis.com';window.BASIS_PRIVY_APP_ID='';window.BASIS_PRIVY_SDK='/js/vendor/privy.js'</script>
+<script src="/js/terminal.js?v=6"></script>
+<script src="/js/app/chain.js?v=2"></script>
+<script src="/js/app/privy.js?v=1"></script>
+<script src="/js/app.js?v=6"></script>
+<script src="/js/help.js?v=1"></script>
+<link rel="stylesheet" href="/css/gate.css?v=1"><script src="/js/gate.js?v=1"></script>
 </body>
 </html>
